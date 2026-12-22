@@ -1,0 +1,5 @@
+{
+  "name": "paris-painting",
+  "owner": { "name": "jwahbeh" },
+  "plugins": [{ "name": "paris-painting", "source": "./", "description": "Paris as a swirling oil painting, with brushstrokes that move" }]
+}
